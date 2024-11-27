@@ -12,7 +12,7 @@ This repository demonstrates how to implement multi-tenancy in a Laravel applica
 ## Requirements
 
 - PHP 8.1+
-- Laravel 10.x
+- Laravel 11.x
 - MySQL 5.7+ or MariaDB equivalent
 - Composer
 
