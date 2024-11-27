@@ -128,11 +128,6 @@ The project uses tenancy middleware to:
 - Automatically switch databases.
 - Restrict access to tenant-specific data.
 
-## Tenant Creation Command
-
-You can create tenants using the command-line interface:
-```bash
-php artisan tenants:create --name="Tenant Name" --email="tenant@example.com"
 
 # License
 
