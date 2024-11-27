@@ -16,6 +16,14 @@ This repository demonstrates how to implement multi-tenancy in a Laravel applica
 - MySQL 5.7+ or MariaDB equivalent
 - Composer
 
+## Demo
+
+### Tenant List Page
+![Tenant List Page](../blob/main/images/tenant-list.png)
+
+### Create Tenant Page
+![Create Tenant Page](../blob/main/images/tenant-create.png)
+
 # Installation Guide
 
 Follow these steps to set up the Laravel Multi-Tenancy project.
