@@ -19,10 +19,10 @@ This repository demonstrates how to implement multi-tenancy in a Laravel applica
 ## Demo
 
 ### Tenant List Page
-![Tenant List Page](https://github.com/kishanbusa4u/blob/main/images/tenant-list.png)
+![Tenant List Page](https://github.com/kishanbusa4u/LaravelMutiTenancyDemo/blob/main/images/tenant-list.png)
 
 ### Create Tenant Page
-![Create Tenant Page](https://github.com/kishanbusa4u/blob/main/images/tenant-create.png)
+![Create Tenant Page](https://github.com/kishanbusa4u/LaravelMutiTenancyDemo/blob/main/images/tenant-create.png)
 
 # Installation Guide
 
