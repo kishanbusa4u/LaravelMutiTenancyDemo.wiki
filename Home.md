@@ -19,10 +19,10 @@ This repository demonstrates how to implement multi-tenancy in a Laravel applica
 ## Demo
 
 ### Tenant List Page
-![Tenant List Page](../blob/main/images/tenant-list.png)
+![Tenant List Page](https://github.com/kishanbusa4u/blob/main/images/tenant-list.png)
 
 ### Create Tenant Page
-![Create Tenant Page](../blob/main/images/tenant-create.png)
+![Create Tenant Page](https://github.com/kishanbusa4u/blob/main/images/tenant-create.png)
 
 # Installation Guide
 
@@ -36,8 +36,8 @@ Follow these steps to set up the Laravel Multi-Tenancy project.
 
 1. **Clone the Repository**:
     ```bash
-    git clone https://github.com/your-username/your-repo.git
-    cd your-repo
+    [git clone https://github.com/kishanbusa4u/LaravelMutiTenancyDemo.git
+    cd LaravelMutiTenancyDemo
     ```
 
 2. **Install Dependencies**:
